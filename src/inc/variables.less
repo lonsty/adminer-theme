@@ -1,27 +1,54 @@
 @menuWidth: 260px;
 @mobileThreshold: 768px;
 
-@bgColor: #fff;
+/* 基础颜色 */
+@white: #fff;
+@black: #000;
+
+/* 文字颜色 */
 @textColor: #444;
+@textColorSecondary: #666;      // 用于禁用文本和提示
 @noteColor: #999;
 @note2Color: #bbb;
 
+/* 链接颜色 */
 @linkColor: #4c71a6;
 @linkColorHover: mix(@linkColor, #000, 80%);
 
+/* 背景色 */
+@bgColor: @white;
 @blockBgColor: #f6f6f6;
-@blockBorderColor: #ddd;
 
+/* 边框和线条颜色 */
+@blockBorderColor: #ddd;
+@borderColorMedium: #aaa;       // 替代 #aaa
+@inputBorderColor: #ccc;
+@lightBorderColor: mix(@linkColor, @inputBgColor, 60%);
+
+/* 输入框背景和文字 */
 @inputBgColor: #fff;
 @inputTextColor: #444;
-@inputBorderColor: #ccc;
 @inputPlaceholderColor: #999;
 
-@lightBorderColor: mix(@linkColor, @inputBgColor, 60%);
+/* 交互相关颜色 */
 @lightBgColor: mix(@linkColor, @inputBgColor, 10%);
 @lightBgColorHover: darken(@lightBgColor, 4%);
+@menuHoverColor: darken(@white, 4%);
 
-@menuHoverColor: darken(#fff, 4%);
-
+/* 代码块颜色 */
 @codeBgColor: #e8f0fa;
 @codeBorderColor: #cde;
+
+/* 透明色 */
+@transparent: transparent;
+
+/* 错误颜色 */
+@errorBorderLight: #cec;  // 边框浅绿色
+@errorBorderDark: #ecc;   // 边框粉色
+@errorText: #900;
+
+/* 特殊颜色 */
+@alertOrange: #E49254;    // js column 边框色
+
+/* 阴影和透明度颜色 */
+@shadowColor: rgba(0,0,0,0.03);

@@ -1,3 +1,5 @@
+@import "variables.less";
+
 html, body,
 header, footer, aside, menu,
 div, span, applet, object, iframe,
@@ -13,7 +15,7 @@ table, caption, tbody, tfoot, thead, tr, th, td {
     padding: 0;
     outline: 0;
     border: none;
-    background: transparent;
+    background: @transparent;
     font-size: 10pt;
     font-weight: normal;
 }
@@ -58,8 +60,8 @@ input[type='submit'], input[type='checkbox'], input[type='radio'], input[type='f
 input[disabled=""] {
     opacity: 0.5;
     cursor: not-allowed;
-    color: #666 !important;
-    border-color: #aaa !important;
+    color: @textColorSecondary !important;
+    border-color: @borderColorMedium !important;
 }
 
 /* Android label form hack */
