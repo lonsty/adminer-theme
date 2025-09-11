@@ -1,0 +1,103 @@
+@menuWidth: 260px;
+@mobileThreshold: 768px;
+
+/* 基础颜色 */
+@white: #fff;             // 亮色背景主色，代替暗色中白
+@black: #000;             // 对比色，暗色文字
+
+/* 文字颜色 */
+@textColor: #444;
+@textColorSecondary: #666;
+@noteColor: #999;
+@note2Color: #bbb;
+
+/* 链接颜色 */
+@linkColor: #4c71a6;
+@linkColorHover: lighten(@linkColor, @black, 80%);
+@linkColorVisited: #003fbf;
+
+/* 背景色 */
+@bgColor: @white;            // 页面背景白色
+@blockBgColor: #f6f6f6;      // 区块背景浅灰
+@fieldsetBgColor: @blockBgColor;
+@lightBgColor: #fff;
+@lightBgColorHover: #ddd;
+
+/* 边框和线条颜色 */
+@blockBorderColor: #ddd;
+@borderColorLight: #ddd;
+@borderColorMedium: #bbb;
+@inputBorderColor: #ccc;
+@lightBorderColor: mix(@linkColor, @inputBgColor, 60%);
+
+/* 输入框背景和文字 */
+@inputBgColor: @white;
+@inputTextColor: @textColor;
+@inputPlaceholderColor: @noteColor;
+
+/* 交互相关颜色 */
+@menuHoverColor: @blockBgColor;
+
+/* 代码块颜色 */
+@codeBgColor: #e8f0fa;
+@codeBorderColor: #cde;
+
+/* 透明色 */
+@transparent: transparent;
+
+/* 错误颜色 */
+@errorBorderLight: #a64d79;
+@errorBorderDark: #d67a9a;
+@errorText: red;
+@errorBackground: #fee;
+
+/* 信息颜色 */
+@messageText: green;
+@messageBackground: #efe;
+
+/* 特殊颜色 */
+@alertOrange: #d07e00;
+@charColor: #007F00;
+@dateColor: #7F007F;
+@enumColor: #007F7F;
+@binaryColor: red;
+
+/* 偶数行表格背景 */
+@tableOddRowBg: @blockBgColor;
+
+/* 时间颜色 */
+@timeColor: silver;
+
+/* icon和按钮背景 */
+@iconBackground: navy;
+@iconHoverBackground: red;
+
+/* 页脚相关 */
+@footerBorderTop: rgba(255,255,255,0.7);
+@footerBackground: #fff;
+
+/* 阴影 */
+@shadowColor: rgba(0,0,0,0.1);
+
+/* 代替 navy/red - 方便管理 */
+@colorNavy: navy;
+@colorRed: red;
+@colorSilver: silver;
+
+// jush 语法高亮颜色变量（亮色主题）
+@jushBlack: #000000;
+@jushGray: gray;
+@jushDarkBlue: #000033;
+@jushLightPinkBg: #FFF0F0;
+@jushGreen: green;
+@jushTeal: teal;
+@jushPurple: purple;
+@jushNavy: navy;
+@jushRed: red;
+@jushLightYellowBg: #FFFFE0;
+@jushLightBlueBg: #F0F0FF;
+@jushLightRedBg: #FFBBB0;
+@jushWhite: #fff;
+@jushBrightGreen: #009F00;
+@jushBrightDarkBlue: #000066;
+@jushLightGrayBg: #eee;

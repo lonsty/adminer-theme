@@ -1,0 +1,103 @@
+@menuWidth: 260px;
+@mobileThreshold: 768px;
+
+/* 基础颜色 */
+@white: #1E1E1E;           // 暗色背景主色，代替纯白
+@black: #FFF;              // 对比色，亮色文字
+
+/* 文字颜色 */
+@textColor: #DDD;          // 主文字浅灰色
+@textColorSecondary: #AAA; // 次文字，中灰色
+@noteColor: #888;          // 注释色，灰色调深一些
+@note2Color: #666;         // 更浅的注释色
+
+/* 链接颜色 */
+@linkColor: #5599EE;       // 亮蓝色，用于链接
+@linkColorHover: lighten(@linkColor, 20%);
+@linkColorVisited: #2E5AFF;       // 新增访问过链接颜色（深海军蓝）
+
+/* 背景色 */
+@bgColor: #121212;         // 页面背景，暗灰接近黑
+@blockBgColor: #1A1A1A;    // 区块背景，比主背景稍浅
+@fieldsetBgColor: @blockBgColor; // fieldset背景颜色（新增）
+@lightBgColor: mix(@linkColor, @blockBgColor, 30%);  // 混合色，亮色区块背景
+@lightBgColorHover: lighten(@lightBgColor, 8%);      // 混合色 hover
+
+/* 边框和线条颜色 */
+@blockBorderColor: #333;   // 深灰边框
+@borderColorLight: #999;   // 新增浅边框，用于 h1 边框等
+@borderColorMedium: #555;  // 中度边框
+@inputBorderColor: #444;   // 输入框边框
+@lightBorderColor: mix(@linkColor, @blockBgColor, 40%); // 混合色边框
+
+/* 输入框背景和文字 */
+@inputBgColor: #222;       // 输入框背景深色
+@inputTextColor: #EEE;     // 输入框文字浅色
+@inputPlaceholderColor: #666; // Placeholder颜色
+
+/* 交互相关颜色 */
+@menuHoverColor: lighten(@blockBgColor, 8%);
+
+/* 代码块颜色 */
+@codeBgColor: #252526;     // 代码块背景
+@codeBorderColor: #3C3C3C; // 代码块边框
+
+/* 透明色 */
+@transparent: transparent;
+
+/* 错误颜色 */
+@errorBorderLight: #A64D79;
+@errorBorderDark: #D67A9A;
+@errorText: #FF6C6B;
+@errorBackground: #290909;  // 新增错误区域背景
+
+/* 信息颜色 */
+@messageText: #6C6;
+@messageBackground: #223322;
+
+/* 特殊颜色 */
+@alertOrange: #D07E00;    // 警告橙色
+@charColor: #0A0;
+@dateColor: #770077;
+@enumColor: #007F7F;
+@binaryColor: @errorText;
+
+/* 偶数行表格背景 */
+@tableOddRowBg: #2A2A2A;   // 新增 odds 偶数行背景
+
+/* 时间颜色 */
+@timeColor: #666;
+
+/* icon和按钮背景 */
+@iconBackground: darken(@linkColor, 30%);
+@iconHoverBackground: @linkColor;
+
+/* 页脚相关 */
+@footerBorderTop: rgba(255, 255, 255, 0.07);
+@footerBackground: @blockBgColor;
+
+/* 阴影 */
+@shadowColor: rgba(0,0,0,0.6);
+
+/* 代替 navy/red - 方便管理 */
+@colorNavy: #5599EE;
+@colorRed: #FF4444;
+@colorSilver: #AAA;
+
+// jush 语法高亮颜色变量（暗色主题）
+@jushBlack: @textColor;
+@jushGray: #999999;
+@jushDarkBlue: #99BBFF;
+@jushLightPinkBg: #3A1A1A;
+@jushGreen: #6C6;
+@jushTeal: #4DB6AC;
+@jushPurple: #AA99CC;
+@jushNavy: #5599EE;
+@jushRed: #FF6C6B;
+@jushLightYellowBg: #3A3A2A;
+@jushLightBlueBg: #2A2A44;
+@jushLightRedBg: #5A2A2A;
+@jushWhite: @black;
+@jushBrightGreen: #00BE00; // 特殊的绿
+@jushBrightDarkBlue: #003399;
+@jushLightGrayBg: #222; // 用作 jush-php_sql 背景
